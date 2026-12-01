@@ -164,3 +164,17 @@ Comprobaciones realizadas:
 - `python3 tools/index.py --drafts`: indexa 6 páginas.
 - `python3 tools/index.py`: indexa 5 páginas.
 - Se ha comprobado en `static/search.json` que aparece el borrador "Esto es un borrador", con la etiqueta `secreto`.
+
+### Ejercicio 3: contar palabras de cada artículo
+
+Se ha añadido la tabla `words(url, n)` a la base de datos SQLite. Para cada página se calcula el número de palabras de su texto y se guarda en `n`.
+
+`tools/index.py` calcula el total de palabras mediante una consulta SQL y genera el archivo `data/words.json`. Hugo utiliza ese dato en `layouts/partials/footer.html` para mostrar el total en el pie de página.
+
+Comprobaciones realizadas:
+- `sqlite3 build/site.db ".tables"`: aparecen las tablas `posts`, `tags` y `words`.
+- `sqlite3 build/site.db "SELECT url, n FROM words ORDER BY url;"`: muestra el recuento de palabras de cada página.
+- `sqlite3 build/site.db "SELECT SUM(n) FROM words;"`: devuelve `213`.
+- `make check`: termina con `check: OK`.
+- `make build`: genera correctamente las 32 páginas.
+- En la página principal aparece «Total de palabras: 213» en el pie de página.

@@ -14,10 +14,11 @@ serve: index   ## Servidor local con recarga: http://localhost:1313/
 check: index   ## Valida que los JSON generados son JSON de verdad
 	python3 -m json.tool static/search.json > /dev/null
 	python3 -m json.tool data/tags.json > /dev/null
+	python3 -m json.tool data/words.json > /dev/null
 	@echo "check: OK"
 
 clean:   ## Borra todo lo generado (public/, resources/, build/, JSON)
-	rm -rf public resources build static/search.json data/tags.json .hugo_build.lock
+	rm -rf public resources build static/search.json data/tags.json data/words.json .hugo_build.lock
 
 maria:   ## SQLite de Chyrp Lite → SQL para MariaDB: make maria ORIGEN=/ruta/blog.sqlite (escribe build/chyrp.sql)
 	@test -n "$(ORIGEN)" || { echo "Uso: make maria ORIGEN=/ruta/blog.sqlite"; exit 1; }
