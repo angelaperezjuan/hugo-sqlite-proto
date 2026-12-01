@@ -145,3 +145,22 @@ git log --format='%h %ad %s' --date=iso | head -20
 ```
 
 "Recuerda ... KISS!" :-)
+
+## Ejercicios realizados
+
+### Ejercicio 1: añadir un artículo con la etiqueta SQL
+
+Se ha añadido el archivo `content/posts/mi-articulo-sql.md`, con el título "Mi artículo sobre SQL" y la etiqueta `sql`.
+
+Se ha comprobado en la página principal que aparece la etiqueta `sql` con un contador de 1 y que el artículo aparece en la lista de últimos posts.
+
+### Ejercicio 2: indexar borradores
+
+Se ha modificado `tools/index.py` para permitir incluir borradores en el índice de búsqueda mediante la opción `--drafts`.
+
+La función `read_all()` acepta el parámetro `include_drafts`, que por defecto es `False`. Al ejecutar `python3 tools/index.py --drafts`, se incluyen los borradores.
+
+Comprobaciones realizadas:
+- `python3 tools/index.py --drafts`: indexa 6 páginas.
+- `python3 tools/index.py`: indexa 5 páginas.
+- Se ha comprobado en `static/search.json` que aparece el borrador "Esto es un borrador", con la etiqueta `secreto`.
