@@ -117,6 +117,37 @@ def comprobar_destino(destino):
     if not {"posts", "post_attributes", "users"} <= tablas:
         sys.exit(f"migrar.py: {destino} no parece una base de datos de Chyrp Lite")
 
+def extraer_desde_db(origen):
+    """Lee las entradas desde la base de datos SQLite del prototipo."""
+    con = sqlite3.connect(origen)
+    con.row_factory = sqlite3.Row
+
+    try:
+        entradas = []
+        filas = con.execute(
+            "SELECT url, title, date, summary, body FROM posts ORDER BY url"
+        ).fetchall()
+
+        for fila in filas:
+            tags = [
+                t["tag"] for t in con.execute(
+                    "SELECT tag FROM tags WHERE url = ? ORDER BY tag",
+                    (fila["url"],)
+                )
+            ]
+
+            entradas.append({
+                "slug": fila["url"].strip("/").split("/")[-1],
+                "titulo": fila["title"],
+                "fecha": fila["date"],
+                "cuerpo": fila["body"],
+                "tags": tags,
+                "draft": False,
+            })
+
+        return entradas
+    finally:
+        con.close()
 
 def buscar_autor(con, login):
     sql, params = (("SELECT id FROM users WHERE login = ?", (login,)) if login
