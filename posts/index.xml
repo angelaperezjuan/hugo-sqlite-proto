@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on Hugo &#43; SQLite</title>
+		<link>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/</link>
+		<description>Recent content in Posts on Hugo &#43; SQLite</description>
+		<generator>Hugo</generator>
+		<language>es</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 17 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Mi artículo sobre SQL</title>
+				<link>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/mi-articulo-sql/</link>
+				<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/mi-articulo-sql/</guid>
+				<description>&lt;p&gt;SQL es un lenguaje utilizado para consultar y gestionar&#xA;información almacenada en bases de datos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Búsqueda sin servidor</title>
+				<link>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/busqueda-sin-servidor/</link>
+				<pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/busqueda-sin-servidor/</guid>
+				<description>&lt;p&gt;El navegador descarga &lt;code&gt;search.json&lt;/code&gt; una vez y filtra en memoria con&#xA;&lt;code&gt;fetch&lt;/code&gt;, &lt;code&gt;filter&lt;/code&gt; y &lt;code&gt;every&lt;/code&gt;. Sin frameworks, sin dependencias.&lt;/p&gt;&#xA;&lt;p&gt;Referencias en MDN:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developer.mozilla.org/es/docs/Web/API/Fetch_API&#34;&gt;Fetch API&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Array/filter&#34;&gt;Array.prototype.filter()&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/String/normalize&#34;&gt;String.prototype.normalize()&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Prueba a buscar &amp;ldquo;sqlite&amp;rdquo; o &amp;ldquo;mdn&amp;rdquo; en la página de inicio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SQLite solo en tiempo de build</title>
+				<link>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/sqlite-en-build-time/</link>
+				<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/sqlite-en-build-time/</guid>
+				<description>&lt;p&gt;SQL es muy buen lenguaje para &lt;strong&gt;agrupar y filtrar&lt;/strong&gt;. Un sitio estático no&#xA;necesita una base de datos &lt;em&gt;en ejecución&lt;/em&gt;, pero sí puede usarla &lt;em&gt;mientras se&#xA;construye&lt;/em&gt;:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;code&gt;tools/index.py&lt;/code&gt; lee el Markdown y rellena &lt;code&gt;build/site.db&lt;/code&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Dos consultas con &lt;code&gt;json_group_array&lt;/code&gt; exportan JSON.&lt;/li&gt;&#xA;&lt;li&gt;Hugo y el navegador consumen esos JSON como cualquier otro fichero.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; tag, &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; total&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; tags &lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; tag &lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; total &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Cada pieza hace una cosa y se conecta con las demás mediante ficheros:&#xA;filosofía Unix pura.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hola, Hugo</title>
+				<link>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/hola-hugo/</link>
+				<pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/hola-hugo/</guid>
+				<description>&lt;p&gt;Hugo lee ficheros Markdown con &lt;em&gt;front matter&lt;/em&gt; y escribe HTML en &lt;code&gt;public/&lt;/code&gt;.&#xA;No hay servidor de aplicaciones, ni base de datos, ni procesos que vigilar.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;hugo new site mi-sitio&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;hugo server&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Escenario real: un departamento publica apuntes y entregas. Con Hugo, el&#xA;despliegue es copiar una carpeta (&lt;code&gt;rsync&lt;/code&gt;, &lt;code&gt;scp&lt;/code&gt;, GitHub Pages&amp;hellip;) y el&#xA;servidor web solo sirve ficheros.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

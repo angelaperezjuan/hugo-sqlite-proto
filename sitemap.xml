@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/mi-articulo-sql/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/busqueda-sin-servidor/</loc>
+    <lastmod>2026-10-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/sqlite-en-build-time/</loc>
+    <lastmod>2026-10-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/about/</loc>
+    <lastmod>2026-10-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://angelaperezjuan.github.io/hugo-sqlite-proto/posts/hola-hugo/</loc>
+    <lastmod>2026-10-27T00:00:00+00:00</lastmod>
+  </url>
+</urlset>
