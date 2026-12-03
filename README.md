@@ -178,3 +178,20 @@ Comprobaciones realizadas:
 - `make check`: termina con `check: OK`.
 - `make build`: genera correctamente las 32 páginas.
 - En la página principal aparece «Total de palabras: 213» en el pie de página.
+
+## P1.2 — Migración a Chyrp Lite con SQLite
+
+Se ha incorporado la migración de las entradas de Hugo a Chyrp Lite mediante
+`tools/migrar.py`, con pruebas en `tools/test_migrar.py` y los objetivos
+`test` y `migrar` del Makefile.
+
+Ejercicios realizados:
+- **Ejercicio 3:** función `extraer_desde_db` para leer entradas y etiquetas
+  desde `build/site.db`. Se comprobó la extracción y la pérdida de formato
+  Markdown al utilizar el texto plano de SQLite.
+- **Ejercicio 6:** consultas SQL para contar entradas por etiqueta en Hugo
+  y Chyrp Lite. Se compararon los resultados y se identificaron las entradas
+  adicionales que explican las diferencias.
+
+También se realizó el mini-reto creando una entrada desde el panel de
+Chyrp Lite y comprobando sus filas en `posts` y `post_attributes`.
